@@ -1,0 +1,6 @@
+{
+  "name": "سوبيرات أونلاين",
+  "description": "تطبيق متجر إلكتروني للمواد الغذائية والمشروبات ومواد النظافة مع سلة التسوق وتأكيد الطلبات بالتوصيل (400 د.ج) ولوحة تحكم كاملة للبائع.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
